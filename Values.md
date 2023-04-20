@@ -1,4 +1,4 @@
-Creating a public polling system can be a complex undertaking, and there are several key factors to consider to ensure that the system is effective, reliable, and ethical. Here are some important things to consider when creating a public polling system:
+Creating a public polling system can be a complex undertaking, and there are several key factors to consider to ensure that the system is effective, reliable, and ethical. Here are the values we try to uphold with the votally tool. 
 
 1. **Privacy and Anonymity**: The polling system should value user privacy and strive to maintain anonymity of user data in order to avoid bias and manipulation of results.
 
